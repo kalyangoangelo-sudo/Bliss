@@ -35,8 +35,8 @@ Edit **config.js**:
 ```javascript
 const SHOP = {
     name: "Bliss Full Days",
-    whatsapp: "256700000000",  // ← Change this to your real WhatsApp number
-    phone: "+256 700 000 000", // ← Your phone number
+    whatsapp: "256 701248260",  // ← Change this to your real WhatsApp number
+    phone: "+256 701248260", // ← Your phone number
     email: "blissfulldays@gmail.com", // ← Your email
     address: "Kampala, Uganda", // ← Your location
     openingHours: "Monday – Saturday: 8:00 AM – 6:00 PM",
@@ -52,7 +52,7 @@ Edit **products.js** to add more products or change existing ones:
     id: 23,
     name: "New Product Name",
     category: "Herbal Powders",
-    price: 30000,
+    price:,
     image: "new-product.jpeg",  // ← Place image in same folder
     description: "Product description here.",
     use: "How to use this product.",
@@ -82,7 +82,7 @@ The product images are already linked. Just make sure your product image files (
 All "Order" and "Chat" buttons connect to your WhatsApp number. Make sure to:
 
 1. Update the WhatsApp number in **config.js**
-2. Format: `256700000000` (country code + number, no + or spaces)
+2. Format: `256701248260` (country code + number, no + or spaces)
 
 ---
 
