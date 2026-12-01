@@ -1,0 +1,23 @@
+{
+    // VS Code will prompt anyone who opens this project to install these extensions.
+    "recommendations": [
+        // Live Server — one-click local server with auto-reload.
+        // Click "Go Live" in the status bar to start, then press F5 to debug.
+        "ritwickdey.liveserver",
+
+        // Prettier — consistent code formatting for HTML, CSS and JS.
+        "esbenp.prettier-vscode",
+
+        // Auto Rename Tag — renames the closing tag when you edit the opening one.
+        "formulahendry.auto-rename-tag",
+
+        // HTML CSS Support — CSS class name completion inside HTML files.
+        "ecmel.vscode-html-css",
+
+        // JavaScript (ES6) snippets — shorthand snippets for common JS patterns.
+        "xabikos.javascriptsnippets",
+
+        // Color Highlight — shows a colour swatch next to hex/rgb values in CSS.
+        "naumovs.color-highlight"
+    ]
+}
